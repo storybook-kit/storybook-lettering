@@ -1,0 +1,13 @@
+{
+  "name": "storybook-lettering",
+  "version": "0.1.0",
+  "description": "Set a picture book's words on its paintings at a fixed size: line breaking, measuring with the book's fonts in a browser, block layout, fit, contrast, and quiet areas of a painting",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "repository": { "type": "git", "url": "git+https://github.com/storybook-kit/storybook-lettering.git" },
+  "exports": { ".": "./src/index.mjs" },
+  "files": ["src"],
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test tests/" },
+  "devDependencies": { "playwright-core": "1.65.2" }
+}
